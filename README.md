@@ -1,8 +1,6 @@
-<h1 align="center">Hi there, I'm Kaiyu Wu (伍开钰), and I go by Marco. 👋</h1>
+<h2 align="center">Hi there, I'm Kaiyu Wu (伍开钰), and I go by Marco. 👋</h2>
 
-<h3 align="center">
-  M.S. Student · <a href="https://sysu.edu.cn/" target="_blank">Sun Yat-sen University</a>
-</h3>
+<p align="center"><b>M.S. Student · Sun Yat-sen University</b></p>
 
 <p align="center">
   <a href="https://marcowky.github.io/">
@@ -19,22 +17,20 @@
   </a>
 </p>
 
-## 🧐 About Me
+### 🧐 About Me
 
-I am a Master's student (2025–2028) at the **School of Computer Science and Engineering, Sun Yat-sen University (SYSU)**, and a member of the **[HCP Lab](https://www.sysu-hcp.net/)**, advised by **[Prof. Keze Wang](https://kezewang.com/)**.
+I am a Master's student (2025–2028) at the School of Computer Science and Engineering, [Sun Yat-sen University (SYSU)](https://www.sysu.edu.cn/), and a member of the [HCP Lab](https://www.sysu-hcp.net/), advised by [Prof. Keze Wang](https://kezewang.com/).
 Previously, I received my B.E. in Software Engineering from SYSU.
 
-🌱 **Status:** I am actively looking for **Research Collaborations** and **Internship Opportunities**. Feel free to reach out!
+*Research Interests:* Multimodal post-training and agents, spanning **GUI grounding**, **reinforcement learning with verifiable rewards**, and **tool-augmented visual reasoning**.
+
+*Ultimate Goal:* Agents that exist in the real world as independent individuals, completing tasks autonomously and continually evolving themselves.
+
+*Status:* I am actively looking for **Research Collaborations** and **Internship Opportunities**.
+Feel free to reach out!
 
 
-## 🎓 Research Interests
-
-My primary research centers on **multimodal post-training and agents**, with a focus on building **reliable supervision and evaluation signals**: trajectory supervision for latent visual search in GUI grounding, consistency rewards for multimodal reasoning, and rubric-based evaluation for open-ended agent reports.
-
-🎯 **Ultimate Goal:** Agents that exist in the real world as independent individuals, completing tasks autonomously and continually evolving themselves.
-
-
-## 📝 Selected Publications
+### 📝 Selected Publications
 
 - **Recurrent Latent Visual Search for GUI Grounding** \
   ***Kaiyu Wu**, Beichen Zheng, Weiyao Huang, Keze Wang* \
