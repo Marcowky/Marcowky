@@ -23,12 +23,12 @@
 <img src="https://raw.githubusercontent.com/Marcowky/Marcowky/main/assets/profile.webp" align="right" width="180" alt="Kaiyu Wu" />
 
 I am a Master's student at the School of Computer Science and Engineering, [Sun Yat-sen University (SYSU)](https://www.sysu.edu.cn/), and a member of the [HCP Lab](https://www.sysu-hcp.net/), advised by [Prof. Keze Wang](https://kezewang.com/).
+Previously, I received my B.E. in Software Engineering from SYSU.
 
-*Research Interests:* Multimodal post-training and agents, spanning **GUI grounding**, **reinforcement learning with verifiable rewards**, and **tool-augmented visual reasoning**.
+Currently, my research focuses on **multimodal post-training and agentic reasoning**: how models learn to perceive, reason, and act reliably through visual search, reinforcement learning, and tool use.
+Looking ahead, I aim to build **autonomous, self-evolving AI** that exists in the real world as an independent individual.
 
-*Ultimate Goal:* Agents that exist in the real world as independent individuals, completing tasks autonomously and continually evolving themselves.
-
-*Status:* I am actively looking for **Research Collaborations** and **Internship Opportunities**.
+I am actively looking for **Research Collaborations** and **Internship Opportunities**.
 Feel free to reach out!
 
 
@@ -67,5 +67,5 @@ Built a multimodal multi-agent system for weather consultation (with a rubric-ba
 - National Scholarship, Ministry of Education of China · 2024
 - First-Class Student Scholarship, Sun Yat-sen University · 2022, 2024, 2025, 2026
 - First Prize (Guangdong Province), Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM) · 2023
-- One-Star Volunteer (~250 hours), Sun Yat-sen University · 2024
+- One-Star Volunteer (250+ hours), Sun Yat-sen University · 2024
 - Champion, Kangle Cup Football Tournament, Sun Yat-sen University · 2022
