@@ -20,6 +20,8 @@
 
 ### 🧐 About Me
 
+<img src="https://raw.githubusercontent.com/Marcowky/Marcowky/main/assets/profile.webp" align="right" width="180" alt="Kaiyu Wu" />
+
 I am a Master's student at the School of Computer Science and Engineering, [Sun Yat-sen University (SYSU)](https://www.sysu.edu.cn/), and a member of the [HCP Lab](https://www.sysu-hcp.net/), advised by [Prof. Keze Wang](https://kezewang.com/).
 
 *Research Interests:* Multimodal post-training and agents, spanning **GUI grounding**, **reinforcement learning with verifiable rewards**, and **tool-augmented visual reasoning**.
