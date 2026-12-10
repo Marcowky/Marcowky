@@ -6,6 +6,7 @@
 [Google Scholar](https://scholar.google.com/citations?user=pwzQQOkAAAAJ) ·
 [Email](mailto:wuky28@mail2.sysu.edu.cn)
 
+---
 
 ### 🧐 About
 
@@ -20,6 +21,7 @@ Looking ahead, I aim to build **autonomous, self-evolving AI** that exists in th
 I am actively looking for **Research Collaborations** and **Internship Opportunities**.
 Feel free to reach out!
 
+---
 
 ### 📝 Publications
 
@@ -37,6 +39,7 @@ EMNLP 2026 Findings · [Paper](https://aclanthology.org/2026.findings-emnlp.2444
 
 For a full list of publications, please visit my [Google Scholar](https://scholar.google.com/citations?user=pwzQQOkAAAAJ).
 
+---
 
 ### 🎓 Education
 
@@ -46,12 +49,14 @@ School of Computer Science and Engineering · [HCP Lab](https://www.sysu-hcp.net
 `2021.09 – 2025.07` **Sun Yat-sen University** · *B.E. in Software Engineering* \
 School of Software Engineering · Top 5%
 
+---
 
 ### 💼 Experience
 
 `2024.10 – 2026.05` **Guangdong Meteorological Observatory** · *Tech Lead (On-site & Remote)* \
 Built a multimodal multi-agent system for weather consultation (with a rubric-based LLM-as-a-Judge benchmark) and Weather-R1 (ICASSP 2026) for logically consistent multimodal reasoning.
 
+---
 
 ### 🏆 Honors & Awards
 
