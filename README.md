@@ -1,24 +1,12 @@
-<h2 align="center">Hi there, I'm Kaiyu Wu (伍开钰), and I go by Marco. 👋</h2>
+## Hi there, I'm Kaiyu Wu (伍开钰), and I go by Marco. 👋
 
-<p align="center"><b>M.S. Student · Sun Yat-sen University</b></p>
-
-<p align="center">
-  <a href="https://marcowky.github.io/">
-    <img src="https://img.shields.io/badge/Homepage-FF4088?logo=hugo&logoColor=white" alt="Homepage"/>
-  </a>
-  <a href="https://github.com/Marcowky">
-    <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://scholar.google.com/citations?user=pwzQQOkAAAAJ">
-    <img src="https://img.shields.io/badge/Google%20Scholar-4285F4?logo=google-scholar&logoColor=white" alt="Google Scholar"/>
-  </a>
-  <a href="mailto:wuky28@mail2.sysu.edu.cn">
-    <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+**M.S. Student · Sun Yat-sen University** \
+[Homepage](https://marcowky.github.io/) ·
+[Google Scholar](https://scholar.google.com/citations?user=pwzQQOkAAAAJ) ·
+[Email](mailto:wuky28@mail2.sysu.edu.cn)
 
 
-### 🧐 About Me
+### 🧐 About
 
 <img src="https://raw.githubusercontent.com/Marcowky/Marcowky/main/assets/profile.webp" align="right" width="25%" alt="Kaiyu Wu" />
 
@@ -32,7 +20,7 @@ I am actively looking for **Research Collaborations** and **Internship Opportuni
 Feel free to reach out!
 
 
-### 📝 Selected Publications
+### 📝 Publications
 
 **Recurrent Latent Visual Search for GUI Grounding** \
 ***Kaiyu Wu**, Beichen Zheng, Weiyao Huang, Keze Wang* \
@@ -45,6 +33,8 @@ ICASSP 2026 (CCF-B) · [Paper](https://arxiv.org/abs/2601.14044) · [Code](https
 **End-to-End Differentiable Optimization of Tool-Augmented Visual Reasoning via Probabilistic Graphs** \
 *Wentao Wan, **Kaiyu Wu**, Qingyang Ma, Nan Kang, Yunjie Chen, Liang Lin, Keze Wang* \
 EMNLP 2026 Findings · [Paper](https://aclanthology.org/2026.findings-emnlp.2444/) · [Code](https://github.com/RodeWayne/eDoT)
+
+For a full list of publications, please visit my [Google Scholar](https://scholar.google.com/citations?user=pwzQQOkAAAAJ).
 
 
 ### 🎓 Education
