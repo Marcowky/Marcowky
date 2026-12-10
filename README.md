@@ -1,4 +1,4 @@
-## Hi there, I'm Kaiyu Wu (伍开钰), and I go by Marco. 👋
+## 👋 Hi there, I'm Kaiyu Wu (伍开钰), and I go by Marco.
 
 **M.S. Student · Sun Yat-sen University** \
 [Homepage](https://marcowky.github.io/) ·
