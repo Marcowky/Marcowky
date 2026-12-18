@@ -27,7 +27,7 @@ Feel free to reach out!
 
 **Recurrent Latent Visual Search for GUI Grounding** \
 ***Kaiyu Wu**, Beichen Zheng, Weiyao Huang, Keze Wang* \
-arXiv preprint, 2026 · [Paper](https://arxiv.org/abs/2610.05185)
+ICLR 2027 (CCF-A) · [Paper](https://arxiv.org/abs/2610.05185)
 
 **Weather-R1: Logically Consistent Reinforcement Fine-Tuning for Multimodal Reasoning in Meteorology** \
 ***Kaiyu Wu**, Pucheng Han, Hualong Zhang, Naigeng Wu, Keze Wang* \
