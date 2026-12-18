@@ -12,7 +12,7 @@
 
 <img src="https://raw.githubusercontent.com/Marcowky/Marcowky/main/assets/profile.webp" align="right" width="25%" alt="Kaiyu Wu" />
 
-I am a Master's student at the School of Computer Science and Engineering, [Sun Yat-sen University (SYSU)](https://www.sysu.edu.cn/), and a member of the [HCP Lab](https://www.sysu-hcp.net/), advised by [Prof. Keze Wang](https://kezewang.com/).
+I am a Master's student at the School of Computer Science and Engineering, [Sun Yat-sen University (SYSU)](https://www.sysu.edu.cn/), and a member of the [HCP Lab](https://www.sysu-hcp.net/), advised by [Prof. Keze Wang](https://kezewang.com/) and [Prof. Liang Lin](http://www.linliang.net/).
 Previously, I received my B.E. in Software Engineering from SYSU.
 
 Currently, my research focuses on **multimodal post-training and agentic reasoning**: how models learn to perceive, reason, and act reliably through visual search, reinforcement learning, and tool use.
@@ -44,7 +44,7 @@ For a full list of publications, please visit my [Google Scholar](https://schola
 ### 🎓 Education
 
 `2025.09 – 2028.07` **Sun Yat-sen University** · *M.S. in Computer Science and Technology* \
-School of Computer Science and Engineering · [HCP Lab](https://www.sysu-hcp.net/) · Advised by [Prof. Keze Wang](https://kezewang.com/)
+School of Computer Science and Engineering · [HCP Lab](https://www.sysu-hcp.net/) · Advised by [Prof. Keze Wang](https://kezewang.com/) and [Prof. Liang Lin](http://www.linliang.net/)
 
 `2021.09 – 2025.07` **Sun Yat-sen University** · *B.E. in Software Engineering* \
 School of Software Engineering · Top 5%
